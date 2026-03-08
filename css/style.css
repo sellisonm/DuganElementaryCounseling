@@ -1,0 +1,73 @@
+/* Dugan Elementary Counseling - Main Stylesheet */
+
+@import url('https://fonts.googleapis.com/css?family=Nunito:400,700|Montserrat:400,700|Quicksand:400,700&display=swap');
+
+body {
+  font-family: 'Nunito', 'Montserrat', 'Quicksand', Arial, sans-serif;
+  background: #f7fafc;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #2e3a59;
+  color: #fff;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+header img {
+  height: 80px;
+  margin-bottom: 0.5rem;
+}
+
+nav {
+  background: #4caf50;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #ffd600;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+  padding: 2rem;
+}
+
+footer {
+  background: #2e3a59;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .container {
+    padding: 1rem;
+  }
+  header img {
+    height: 60px;
+  }
+}
