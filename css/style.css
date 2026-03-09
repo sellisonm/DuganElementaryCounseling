@@ -11,7 +11,7 @@ body {
 }
 
 header {
-  background: #2e3a59;
+  background: rgb(112, 70, 143);
   color: #fff;
   padding: 1.5rem 0;
   text-align: center;
@@ -52,7 +52,7 @@ nav a:hover {
 }
 
 footer {
-  background: #2e3a59;
+  background: rgb(112, 70, 143);
   color: #fff;
   text-align: center;
   padding: 1rem 0;
